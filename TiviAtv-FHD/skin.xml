@@ -270,6 +270,25 @@
 		     alfasini oldugu gibi yazar, goruntuyle birlestirmeyi kutu donanimi yapar -->
 		<eLabel position="0,560" size="1920,520" backgroundColor="#ff0a0f13,#8c0a0f13,#140a0f13,vertical" zPosition="0" />
 
+		<!-- OAWeather: compact weather widget at the upper-right of the InfoBar -->
+		<eLabel position="1460,582" size="392,104" backgroundColor="#660a0f13" cornerRadius="16" zPosition="1" />
+		<widget source="session.OAWeather" render="Label" position="1480,590" size="270,26"
+		        font="TMB;22" foregroundColor="text" transparent="1" halign="right" valign="center" noWrap="1" zPosition="2">
+			<convert type="OAWeather">cityarea</convert>
+		</widget>
+		<widget source="session.OAWeather" render="OAWeatherPixmap" position="1780,614" size="56,56"
+		        alphatest="blend" transparent="1" zPosition="2">
+			<convert type="OAWeather">weathericon,current</convert>
+		</widget>
+		<widget source="session.OAWeather" render="Label" position="1600,616" size="166,48"
+		        font="TMB;38" foregroundColor="text" transparent="1" halign="right" valign="center" noWrap="1" zPosition="2">
+			<convert type="OAWeather">temperature_current</convert>
+		</widget>
+		<widget source="session.OAWeather" render="Label" position="1480,660" size="286,24"
+		        font="TM;19" foregroundColor="textDim" transparent="1" halign="right" valign="center" noWrap="1" zPosition="2">
+			<convert type="OAWeather">temperature_high_low,day1</convert>
+		</widget>
+
 		<!-- logo karosu + numara / kanal -->
 		<eLabel position="68,826" size="228,132" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="22" zPosition="1" />
 		<widget source="session.CurrentService" render="Picon" position="82,838" size="200,108"
