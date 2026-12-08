@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,11 +16,20 @@ jobs:
       - name: Build package
         run: |
           python3 tools/build_ipk.py
+      - name: Commit install package
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dist/
+          if ! git diff --cached --quiet; then
+            git commit -m "Build install package"
+            git push
+          fi
       - name: Upload IPK
         uses: actions/upload-artifact@v4
         with:
-          name: enigma2-plugin-skins-tiviatv-fhd-1.0.14
+          name: enigma2-plugin-skins-tiviatv-fhd-${{ github.sha }}
           path: |
-            dist/enigma2-plugin-skins-tiviatv-fhd_1.0.14_all.ipk
-            dist/enigma2-plugin-skins-tiviatv-fhd_1.0.14_all.ipk.sha256
+            dist/enigma2-plugin-skins-tiviatv-fhd_*_all.ipk
+            dist/enigma2-plugin-skins-tiviatv-fhd_*_all.ipk.sha256
           if-no-files-found: error
