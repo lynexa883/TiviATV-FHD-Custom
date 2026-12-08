@@ -44,7 +44,7 @@ WEIGHTS = ("Thin", "Light", "Book", "Regular", "Medium", "SemiBold", "DemiBold",
 # Ayni piksel boyunda aileler farkli buyuklukte gorunur; skin olculeri dar bir
 # font (Sony Sketch) icin kuruldu. Genis / iri x-yukseklikli aileler kucultulur ki
 # yazilar kutularina sigsin. Listede olmayan aile 100.
-SCALE = {"Inter": 92, "Geist": 94}
+SCALE = {"Inter": 92, "Geist": 94, "Vazirmatn": 94}
 
 TEMPLATE = """<skin>
 \t<!-- TiviATV FHD  -  active typeface set

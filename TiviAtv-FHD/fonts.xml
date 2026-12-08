@@ -3,11 +3,11 @@
 	     Written by the "TiviATV Font" plugin; can also be edited by hand.
 	     skin.xml loads it with <include>; the font names never change. -->
 	<fonts>
-		<!-- Inter -->
-		<font filename="Inter-Regular.ttf" name="TM" scale="92" />
-		<font filename="Inter-Medium.ttf" name="TMM" scale="92" />
-		<font filename="Inter-SemiBold.ttf" name="TMB" scale="92" />
-		<font filename="Inter-Bold.ttf" name="TMX" scale="92" />
+		<!-- Vazirmatn: Regular for body text, Bold for emphasized labels -->
+		<font filename="Vazirmatn-Regular.ttf" name="TM" scale="94" />
+		<font filename="Vazirmatn-Regular.ttf" name="TMM" scale="94" />
+		<font filename="Vazirmatn-Bold.ttf" name="TMB" scale="94" />
+		<font filename="Vazirmatn-Bold.ttf" name="TMX" scale="94" />
 		<!-- font that comes with the box (VFD and fallback) -->
 		<font filename="nmsbd.ttf"  name="Regular" scale="100" />
 		<!-- icon font (speaker, file and list icons): openATV 8 registers its own

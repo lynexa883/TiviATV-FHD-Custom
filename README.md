@@ -47,8 +47,10 @@ their own variants in the skin (see [Other images](#other-images-openvix)).
 
    Row height comes from this number (list height ÷ rows), not from the skin;
    change it if rows look too tight or too loose.
-5. **Typeface (optional).** **TiviATV Font** in the same menu: Inter
-   (default), Geist, Barlow or any other font on the box.
+5. **Typeface (optional).** **TiviATV Font** in the same menu: Vazirmatn is
+   included (Regular and Bold), alongside Inter, Geist, Barlow and other fonts
+   found on the box. Selecting Vazirmatn applies it to the skin menus, channel
+   lists, InfoBar and EPG; third-party plugin screens are not modified.
 
 **Update:** run the same command again. Your font choice is kept.
 

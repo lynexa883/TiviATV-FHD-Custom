@@ -171,7 +171,7 @@ def main():
 	control = "\n".join([
 		"Package: " + PKG,
 		"Version: " + ver,
-		"Description: TiviATV FHD - TiviMate-style 1920x1080 skin for openATV, without PNGs (Inter typeface)",
+		"Description: TiviATV FHD - TiviMate-style 1920x1080 skin for openATV, with Vazirmatn typeface",
 		"Section: skins",
 		"Priority: optional",
 		"Maintainer: Furkan YILDIRIM",
