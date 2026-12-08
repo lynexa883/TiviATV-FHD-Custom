@@ -468,7 +468,7 @@
 		        font="TMB;38" foregroundColor="text" transparent="1" valign="center" noWrap="1" zPosition="2" />
 
 		<widget name="list" position="40,116" size="940,860" transparent="1" zPosition="2"
-		        serviceItemHeight="86" serviceNameFont="TMB;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
+		        serviceItemHeight="86" serviceNameFont="TM;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
 		        itemCornerRadius="16" itemCornerRadiusSelected="16"
 		        backgroundColorSelected="focus" foregroundColorSelected="text"
 		        listMarginLeft="24" listMarginRight="24" fieldMargins="16"
@@ -696,7 +696,7 @@
 		<widget source="Title" render="Label" position="64,36" size="880,60"
 		        font="TMB;38" foregroundColor="text" transparent="1" valign="center" noWrap="1" zPosition="2" />
 		<widget name="list" position="40,116" size="940,860" transparent="1" zPosition="2"
-		        serviceNameFont="TMB;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
+		        serviceNameFont="TM;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
 		        itemCornerRadiusSelected="16" backgroundColorSelected="focus" foregroundColorSelected="text"
 		        colorServiceDescription="textDim" colorServiceDescriptionSelected="textDim"
 		        listMarginLeft="24" listMarginRight="24"
@@ -713,7 +713,7 @@
 		<widget source="Title" render="Label" position="64,36" size="880,60"
 		        font="TMB;38" foregroundColor="text" transparent="1" valign="center" noWrap="1" zPosition="2" />
 		<widget name="list" position="40,116" size="940,860" transparent="1" zPosition="2"
-		        serviceNameFont="TMB;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
+		        serviceNameFont="TM;32" serviceNumberFont="TM;28" serviceInfoFont="TM;24"
 		        itemCornerRadiusSelected="16" backgroundColorSelected="focus" foregroundColorSelected="text"
 		        colorServiceDescription="textDim" colorServiceDescriptionSelected="textDim"
 		        listMarginLeft="24" listMarginRight="24"
