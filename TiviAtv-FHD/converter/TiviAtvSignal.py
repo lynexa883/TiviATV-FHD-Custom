@@ -8,6 +8,7 @@
 #   AGC      -> Progress icin deger (0-100)
 #   SNRText  -> "86%"        (IPTV'de bos; Turkce arayuzde "%86")
 #   AGCText  -> "76%"        (IPTV'de bos)
+#   BER      -> "BER 0"      (DVB'de ham bit hata sayisi; IPTV'de bos)
 #   Speed    -> "3.76 Mb/s"  (DVB'de bos)
 #   IsDVB    -> ConditionalShowHide icin bool
 #   (argumansiz) -> "SNR 86%  ·  AGC 76%" ya da "3.76 Mb/s"
@@ -41,7 +42,7 @@ def pct(value):
 	"""Yuzde: Ingilizce "86%", Turkce arayuzde "%86"."""
 	return ("%%%d" if turkish() else "%d%%") % value
 
-SUMMARY, SNR, AGC, SNR_TEXT, AGC_TEXT, SPEED, IS_DVB = range(7)
+SUMMARY, SNR, AGC, SNR_TEXT, AGC_TEXT, SPEED, IS_DVB, BER = range(8)
 
 MODES = {
 	"SNR": SNR,
@@ -50,6 +51,7 @@ MODES = {
 	"AGCText": AGC_TEXT,
 	"Speed": SPEED,
 	"IsDVB": IS_DVB,
+	"BER": BER,
 }
 
 
@@ -107,6 +109,9 @@ class TiviAtvSignal(Poll, Converter, object):
 		if self.mode == AGC_TEXT:
 			agc = self.percent("agc")
 			return "" if snr is None or agc is None else pct(agc)
+		if self.mode == BER:
+			ber = getattr(self.source, "ber", None)
+			return "" if ber is None else "BER %s" % ber
 		if self.mode == SPEED:
 			if snr is not None:
 				return ""
