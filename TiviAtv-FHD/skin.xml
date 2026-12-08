@@ -392,61 +392,71 @@
 			<convert type="ClockToText">Format:%d.%m.%Y</convert>
 		</widget>
 
-		<!-- Transponder capsule: left-to-right orbital position | frequency | polarization | symbol rate -->
-		<eLabel position="1186,940" size="340,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
-		<widget source="session.CurrentService" render="Label" position="1194,940" size="100,34"
-		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+		<!-- Transponder capsule: compact spacing leaves room for BER beside SNR / AGC -->
+		<eLabel position="1186,940" size="278,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
+		<widget source="session.CurrentService" render="Label" position="1194,940" size="66,34"
+		        font="TMB;17" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
 			<convert type="PliExtraInfo">OrbitalPosition</convert>
 			<convert type="TiviAtvText" />
 		</widget>
-		<widget source="session.CurrentService" render="Label" position="1294,940" size="112,34"
-		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+		<widget source="session.CurrentService" render="Label" position="1260,940" size="78,34"
+		        font="TMB;17" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
 			<convert type="PliExtraInfo">TransponderFrequency</convert>
 			<convert type="TiviAtvText">Trim3</convert>
 		</widget>
-		<widget source="session.CurrentService" render="Label" position="1406,940" size="34,34"
-		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+		<widget source="session.CurrentService" render="Label" position="1338,940" size="30,34"
+		        font="TMB;17" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
 			<convert type="PliExtraInfo">TransponderPolarization</convert>
 			<convert type="TiviAtvText" />
 		</widget>
-		<widget source="session.CurrentService" render="Label" position="1440,940" size="78,34"
-		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+		<widget source="session.CurrentService" render="Label" position="1368,940" size="88,34"
+		        font="TMB;17" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
 			<convert type="PliExtraInfo">TransponderSymbolRate</convert>
 			<convert type="TiviAtvText">Trim3</convert>
 		</widget>
 
-		<!-- sinyal: yuzde barin icinde (DVB) / akis hizi (IPTV) -->
-		<widget source="session.FrontendStatus" render="Label" position="1540,943" size="150,28" text=" "
+		<!-- DVB: SNR / AGC percentage bars + raw BER value; IPTV: stream speed -->
+		<widget source="session.FrontendStatus" render="Label" position="1476,943" size="112,28" text=" "
 		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
 			<convert type="ConditionalShowHide" />
 		</widget>
-		<widget source="session.FrontendStatus" render="Progress" position="1540,943" size="150,28"
+		<widget source="session.FrontendStatus" render="Progress" position="1476,943" size="112,28"
 		        foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0"
 		        transparent="1" zPosition="3">
 			<convert type="TiviAtvSignal">SNR</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1540,943" size="150,28"
-		        font="TMB;18" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
+		<widget source="session.FrontendStatus" render="Label" position="1476,943" size="112,28"
+		        font="TMB;17" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
 		        noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">SNRText</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1702,943" size="150,28" text=" "
+		<widget source="session.FrontendStatus" render="Label" position="1600,943" size="112,28" text=" "
 		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
 			<convert type="ConditionalShowHide" />
 		</widget>
-		<widget source="session.FrontendStatus" render="Progress" position="1702,943" size="150,28"
+		<widget source="session.FrontendStatus" render="Progress" position="1600,943" size="112,28"
 		        foregroundColor="#00718096,#00ffffff,horizontal" cornerRadius="14" borderWidth="0"
 		        transparent="1" zPosition="3">
 			<convert type="TiviAtvSignal">AGC</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1702,943" size="150,28"
-		        font="TMB;18" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
+		<widget source="session.FrontendStatus" render="Label" position="1600,943" size="112,28"
+		        font="TMB;17" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
 		        noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">AGCText</convert>
 		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1486,940" size="366,34"
+		<widget source="session.FrontendStatus" render="Label" position="1724,943" size="128,28" text=" "
+		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
+			<convert type="TiviAtvSignal">IsDVB</convert>
+			<convert type="ConditionalShowHide" />
+		</widget>
+		<widget source="session.FrontendStatus" render="Label" position="1724,943" size="128,28"
+		        font="TMB;17" foregroundColor="text" transparent="1" halign="center" valign="center"
+		        noWrap="1" zPosition="4">
+			<convert type="TiviAtvSignal">BER</convert>
+		</widget>
+		<widget source="session.FrontendStatus" render="Label" position="1476,940" size="376,34"
 		        font="TMB;24" foregroundColor="textDim" transparent="1" halign="right" valign="center"
 		        noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">Speed</convert>
@@ -2454,7 +2464,7 @@
 		<eLabel position="0,0" size="1920,1080" backgroundColor="scrim" zPosition="0" />
 		<eLabel position="480,300" size="960,480" backgroundColor="card" cornerRadius="24" zPosition="0" />
 		<eLabel position="536,344" size="848,64" text="TiviATV FHD" font="TMB;48" foregroundColor="text" transparent="1" valign="center" zPosition="1" />
-		<eLabel position="536,416" size="848,40" text="Version 1.0.16" font="TM;28" foregroundColor="textDim" transparent="1" valign="center" zPosition="1" />
+		<eLabel position="536,416" size="848,40" text="Version 1.0.17" font="TM;28" foregroundColor="textDim" transparent="1" valign="center" zPosition="1" />
 		<eLabel position="536,480" size="848,2" backgroundColor="line" zPosition="1" />
 		<eLabel position="536,504" size="848,84" text="A TiviMate-style skin for openATV, drawn by the enigma2 engine without a single PNG." font="TM;28" foregroundColor="text" transparent="1" zPosition="1" />
 		<eLabel position="536,604" size="848,40" text="Furkan YILDIRIM" font="TMB;28" foregroundColor="text" transparent="1" valign="center" zPosition="1" />
