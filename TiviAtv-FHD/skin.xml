@@ -392,6 +392,29 @@
 			<convert type="ClockToText">Format:%d.%m.%Y</convert>
 		</widget>
 
+		<!-- Transponder capsule: left-to-right symbol rate | polarization | frequency | orbital position -->
+		<eLabel position="1186,940" size="340,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
+		<widget source="session.CurrentService" render="Label" position="1194,940" size="78,34"
+		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="PliExtraInfo">TransponderSymbolRate</convert>
+			<convert type="TiviAtvText" />
+		</widget>
+		<widget source="session.CurrentService" render="Label" position="1272,940" size="34,34"
+		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="PliExtraInfo">TransponderPolarization</convert>
+			<convert type="TiviAtvText" />
+		</widget>
+		<widget source="session.CurrentService" render="Label" position="1306,940" size="112,34"
+		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="PliExtraInfo">TransponderFrequency</convert>
+			<convert type="TiviAtvText" />
+		</widget>
+		<widget source="session.CurrentService" render="Label" position="1418,940" size="100,34"
+		        font="TMB;18" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
+			<convert type="PliExtraInfo">OrbitalPosition</convert>
+			<convert type="TiviAtvText" />
+		</widget>
+
 		<!-- sinyal: yuzde barin icinde (DVB) / akis hizi (IPTV) -->
 		<widget source="session.FrontendStatus" render="Label" position="1540,943" size="150,28" text=" "
 		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
