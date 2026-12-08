@@ -46,6 +46,7 @@ class TiviAtvText(Converter, object):
 		self.blank = type.strip() == "Blank"
 		self.crypto = type.strip() == "Crypto"
 		self.audio = type.strip() == "Audio"
+		self.trim3 = type.strip() == "Trim3"
 
 	def serviceInfo(self):
 		"""Zincirin basindaki CurrentService'in bilgisi (Crypto icin)."""
@@ -100,6 +101,8 @@ class TiviAtvText(Converter, object):
 			return ""
 		if self.crypto and text:
 			return self.cryptoName(text)
+		if self.trim3 and len(text) > 5 and text.endswith("000") and text[:-3].isdigit():
+			return text[:-3]
 		return text
 
 	@cached
