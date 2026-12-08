@@ -7,7 +7,7 @@ a single PNG**.
 
 ![TiviATV FHD: channel list, TV guide, infobar, multi EPG](docs/screenshots/hero.jpg)
 
-**Türkçe:** [README.tr.md](README.tr.md) · [Installation](#installation) · [Screenshots](#screenshots)
+**Languages:** [English](README.md) · [فارسی 🇮🇷](README.fa.md) · [Türkçe](README.tr.md) · [Installation](#installation) · [Screenshots](#screenshots)
 
 ## Requirements
 
