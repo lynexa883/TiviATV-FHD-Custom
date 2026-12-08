@@ -106,6 +106,25 @@ COLOR_LIST_ATTRS = {"iconColors"}  # her glif icin bir renk, virgullu
 # skin.py enigma2icons.ttf'yi kendisi kaydeder (ikon glifleri)
 fonts.add("enigma2icons")
 
+# Attributes consumed by the openATV GraphicalEPG/GraphicalEPGPIG list renderer.
+# They are not parsed by skin.py itself, so discover-by-source above cannot see them.
+supported |= {
+    "ServiceBorderWidth", "ServiceFontGraphical", "ServiceForegroundColor",
+    "ServiceForegroundColorNow", "ServiceNamePadding", "ServiceNumberPadding",
+    "ZapBackgroundColor", "ZapBackgroundColorSelected", "ZapForegroundColor",
+    "ZapForegroundColorSelected", "EntryBackgroundColorNow",
+    "EntryBackgroundColorNowSelected", "EntryBackgroundColorPast",
+    "EntryBackgroundColorPastSelected", "EntryFontGraphical",
+    "EntryForegroundColor", "EntryForegroundColorNow",
+    "EntryForegroundColorNowSelected", "EntryForegroundColorPast",
+    "EntryForegroundColorPastSelected", "EntryForegroundColorSelected",
+    "EventBorderWidth", "EventNamePadding", "RecordBackgroundColor",
+    "RecordBackgroundColorSelected", "RecordForegroundColor",
+    "RecordForegroundColorSelected", "ServiceBackgroundColor",
+    "ServiceBackgroundColorNow", "ServiceBorderColor",
+}
+
+
 HEX = re.compile(r"^#[0-9a-fA-F]{6}$|^#[0-9a-fA-F]{8}$")
 
 
