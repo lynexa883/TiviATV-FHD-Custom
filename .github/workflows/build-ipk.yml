@@ -1,0 +1,26 @@
+name: Build IPK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build package
+        run: |
+          python3 tools/build_ipk.py
+      - name: Upload IPK
+        uses: actions/upload-artifact@v4
+        with:
+          name: enigma2-plugin-skins-tiviatv-fhd-1.0.14
+          path: |
+            dist/enigma2-plugin-skins-tiviatv-fhd_1.0.14_all.ipk
+            dist/enigma2-plugin-skins-tiviatv-fhd_1.0.14_all.ipk.sha256
+          if-no-files-found: error
