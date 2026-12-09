@@ -415,7 +415,7 @@
 			<convert type="TiviAtvText">Trim3</convert>
 		</widget>
 
-		<!-- DVB: SNR / AGC percentage bars + raw BER value; IPTV: stream speed -->
+		<!-- DVB: SNR / AGC percentage bars; IPTV: stream speed -->
 		<widget source="session.FrontendStatus" render="Label" position="1476,943" size="112,28" text=" "
 		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
 			<convert type="TiviAtvSignal">IsDVB</convert>
@@ -445,16 +445,6 @@
 		        font="TMB;17" foregroundColor="text" borderWidth="2" borderColor="bg" transparent="1" halign="center" valign="center"
 		        noWrap="1" zPosition="4">
 			<convert type="TiviAtvSignal">AGCText</convert>
-		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1724,943" size="128,28" text=" "
-		        backgroundColor="track" cornerRadius="14" transparent="0" zPosition="2">
-			<convert type="TiviAtvSignal">IsDVB</convert>
-			<convert type="ConditionalShowHide" />
-		</widget>
-		<widget source="session.FrontendStatus" render="Label" position="1724,943" size="128,28"
-		        font="TMB;17" foregroundColor="text" transparent="1" halign="center" valign="center"
-		        noWrap="1" zPosition="4">
-			<convert type="TiviAtvSignal">BER</convert>
 		</widget>
 		<widget source="session.FrontendStatus" render="Label" position="1476,940" size="376,34"
 		        font="TMB;24" foregroundColor="textDim" transparent="1" halign="right" valign="center"
