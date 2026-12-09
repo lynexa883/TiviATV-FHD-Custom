@@ -392,7 +392,7 @@
 			<convert type="ClockToText">Format:%d.%m.%Y</convert>
 		</widget>
 
-		<!-- Transponder capsule: compact spacing leaves room for BER beside SNR / AGC -->
+		<!-- Transponder capsule: satellite and transponder information -->
 		<eLabel position="1186,940" size="278,34" backgroundColor="chip" widgetBorderWidth="2" widgetBorderColor="edge" cornerRadius="17" zPosition="2" />
 		<widget source="session.CurrentService" render="Label" position="1194,940" size="66,34"
 		        font="TMB;17" foregroundColor="textDim" transparent="1" halign="center" valign="center" noWrap="1" zPosition="3">
